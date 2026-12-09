@@ -17,6 +17,12 @@
     - type: IntrinsicRadioReceiver
     - type: IntrinsicRadioTransmitter
     - type: ActiveRadio
+    - type: CMUDroneAndroid
+    - type: PyroWhitelist
+    - type: ScoutWhitelist
+    - type: DemoSpecWhitelist
+    - type: SharpSpecWhitelist
+    - type: SniperWhitelist
   - type: Inventory
     templateId: cmuDroneAndroid
   # AU14MobWorkingJoe is the behavioral parent and also supplies an appearance;
@@ -47,17 +53,17 @@
     canUseGuns: true
     removeComponents: CMUDroneAndroidRemoveComponents
     generation: cmu-species-drone-android-generation
-    critThreshold: 74
-    deadThreshold: 80
+    critThreshold: 180
+    deadThreshold: 185
     repairTime: 5
-    selfRepairTime: 9999
+    selfRepairTime: 60
     hideGeneration: true
     useHumanHealthIcons: true
     hideXenoSynthIcon: true
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 10
+        Blunt: 25
   - type: RMCInnateSlowdown
     slowdown: 1.15
   - type: NoClothingSlowdown
