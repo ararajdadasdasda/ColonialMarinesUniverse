@@ -53,10 +53,10 @@
     canUseGuns: true
     removeComponents: CMUDroneAndroidRemoveComponents
     generation: cmu-species-drone-android-generation
-    critThreshold: 180
-    deadThreshold: 185
+    critThreshold: 194
+    deadThreshold: 195
     repairTime: 5
-    selfRepairTime: 60
+    selfRepairTime: 80
     hideGeneration: true
     useHumanHealthIcons: true
     hideXenoSynthIcon: true
