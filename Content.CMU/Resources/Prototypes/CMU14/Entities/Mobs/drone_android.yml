@@ -56,7 +56,7 @@
     critThreshold: 194
     deadThreshold: 195
     repairTime: 5
-    selfRepairTime: 80
+    selfRepairTime: 999
     hideGeneration: true
     useHumanHealthIcons: true
     hideXenoSynthIcon: true
