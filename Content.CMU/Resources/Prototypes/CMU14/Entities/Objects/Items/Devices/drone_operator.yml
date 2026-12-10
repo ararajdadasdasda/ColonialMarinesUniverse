@@ -208,7 +208,7 @@
       RMCSkillSpecialistWeapons: 1
       RMCSkillMeleeWeapons: 2
       RMCSkillSmartGun: 1
-      RMCSkillEndurance: 4
+      RMCSkillEndurance: 3
 
 - type: entity
   parent: CMUDroneModuleBase
