@@ -17,7 +17,8 @@
     - type: IntrinsicRadioReceiver
     - type: IntrinsicRadioTransmitter
     - type: ActiveRadio
-    - type: CMUDroneAndroid
+  - type: AddComponents
+    components: 
     - type: PyroWhitelist
     - type: ScoutWhitelist
     - type: DemoSpecWhitelist
