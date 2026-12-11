@@ -96,7 +96,6 @@ public sealed class CMUDroneModuleDurabilityTest : GameTest
             SEntMan.GetComponent<CMUDroneAndroidComponent>(drone).LimbSeveranceChanceMultiplier = multiplier;
 
             var body = Server.System<SharedBodySystem>();
-            var arm = body.GetBodyChildren(drone).First(part => part.Component.PartType == BodyPartType.Arm);
             var sever = new BodyPartSeverAttemptEvent(drone, arm.Id, BodyPartType.Arm);
             SEntMan.EventBus.RaiseLocalEvent(arm.Id, ref sever, broadcast: true);
 
