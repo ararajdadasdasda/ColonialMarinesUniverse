@@ -54,6 +54,8 @@
     hideGeneration: true
     useHumanHealthIcons: true
     hideXenoSynthIcon: true
+  - type: DamageReceivedModifier
+    multiplier: 1
   - type: MeleeWeapon
     damage:
       types:

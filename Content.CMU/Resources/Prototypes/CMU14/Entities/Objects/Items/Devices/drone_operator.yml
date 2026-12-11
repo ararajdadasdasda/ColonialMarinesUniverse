@@ -77,6 +77,7 @@
     - id: CMWrench
     - id: CMWelder
     - id: CMUDroneModuleCombat
+    - id: CMUDroneModuleMelee
     - id: CMUDroneModuleCare
 
 - type: entity
@@ -209,6 +210,23 @@
       RMCSkillMeleeWeapons: 3
       RMCSkillSmartGun: 1
       RMCSkillEndurance: 3
+
+- type: entity
+  parent: CMUDroneModuleBase
+  id: CMUDroneModuleMelee
+  name: drone melee combat module
+  description: A close-quarters module that reduces incoming damage by 20%, gives limbs a 50% chance to resist non-surgical severance, and grants the Machine Grip.
+  components:
+  - type: Sprite
+    state: mcontroller
+  - type: CMUDroneModule
+    skills:
+      RMCSkillCqc: 4
+      RMCSkillMeleeWeapons: 4
+      RMCSkillEndurance: 3
+    damageReceivedMultiplier: 0.8
+    severanceChanceMultiplier: 0.5
+      machineGrip: true
 
 - type: entity
   parent: CMUDroneModuleBase
