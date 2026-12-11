@@ -41,7 +41,7 @@ public sealed class CMUDroneModuleDurabilityTest : GameTest
             Assert.That(hands.TryPickupAnyHand(user, screwdriver), Is.True);
 
             var install = new InteractUsingEvent(user, module, drone, SEntMan.GetCoordinates(drone));
-            SEntMan.EventBus.RaiseLocalEvent(drone, install);
+            SEntMan.EventBus.RaiseLocalEvent(SEntMan.GetNetCoordinates(drone), install);
         });
 
         await Pair.RunSeconds(5);
@@ -67,7 +67,7 @@ public sealed class CMUDroneModuleDurabilityTest : GameTest
             Assert.That(applied!.GetTotal(), Is.EqualTo(FixedPoint2.New(16)));
 
             var uninstall = new InteractUsingEvent(user, screwdriver, drone, SEntMan.GetCoordinates(drone));
-            SEntMan.EventBus.RaiseLocalEvent(drone, uninstall);
+            SEntMan.EventBus.RaiseLocalEvent(SEntMan.GetNetCoordinates(drone), uninstall);
         });
 
         await Pair.RunSeconds(5);
