@@ -206,7 +206,7 @@
       RMCSkillCqc: 4
       RMCSkillFirearms: 4
       RMCSkillSpecialistWeapons: 1
-      RMCSkillMeleeWeapons: 2
+      RMCSkillMeleeWeapons: 3
       RMCSkillSmartGun: 1
       RMCSkillEndurance: 3
     - type: DemoSpecWhitelist
