@@ -17,13 +17,6 @@
     - type: IntrinsicRadioReceiver
     - type: IntrinsicRadioTransmitter
     - type: ActiveRadio
-  - type: addComponents
-    components: 
-    - type: PyroWhitelist
-    - type: ScoutWhitelist
-    - type: DemoSpecWhitelist
-    - type: SharpSpecWhitelist
-    - type: SniperWhitelist
   - type: Inventory
     templateId: cmuDroneAndroid
   # AU14MobWorkingJoe is the behavioral parent and also supplies an appearance;
