@@ -97,8 +97,8 @@ public sealed class CMUDroneModuleDurabilityTest : GameTest
 
             var body = Server.System<SharedBodySystem>();
             var arm = body.GetBodyChildren(drone).First(part => part.Component.PartType == BodyPartType.Arm);
-            var sever = new BodyPartSeverAttemptEvent(drone, arm.Owner, BodyPartType.Arm);
-            SEntMan.EventBus.RaiseLocalEvent(arm.Owner, ref sever, broadcast: true);
+            var sever = new BodyPartSeverAttemptEvent(drone, arm.Id, BodyPartType.Arm);
+            SEntMan.EventBus.RaiseLocalEvent(arm.Id, ref sever, broadcast: true);
 
             Assert.That(sever.Succeeded, Is.EqualTo(expectSever));
         });
