@@ -226,7 +226,7 @@
       RMCSkillEndurance: 4
     damageReceivedMultiplier: 0.8
     severanceChanceMultiplier: 0.5
-      machineGrip: true
+    machineGrip: true
 
 - type: entity
   parent: CMUDroneModuleBase

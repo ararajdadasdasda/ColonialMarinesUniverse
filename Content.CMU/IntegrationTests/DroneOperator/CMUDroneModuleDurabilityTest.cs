@@ -1,11 +1,10 @@
-using System.Linq;
 using Content.IntegrationTests.Fixtures;
 using Content.Shared._RMC14.Fireman;
 using Content.Shared.Body.Part;
-using Content.Shared.Body.Systems;
 using Content.Shared.CMU14.Combat.Grip;
 using Content.Shared.CMU14.DroneOperator;
 using Content.Shared.CMU14.Medical.Anatomy.BodyParts.Events;
+using Content.Shared.CMU14.Medical.Core;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Systems;
 using Content.Shared.FixedPoint;
@@ -40,8 +39,12 @@ public sealed class CMUDroneModuleDurabilityTest : GameTest
             Assert.That(hands.TryPickupAnyHand(user, module), Is.True);
             Assert.That(hands.TryPickupAnyHand(user, screwdriver), Is.True);
 
-            var install = new InteractUsingEvent(user, module, drone, SEntMan.GetCoordinates(drone));
-            SEntMan.EventBus.RaiseLocalEvent(SEntMan.GetNetCoordinates(drone), install);
+            var install = new InteractUsingEvent(
+                user,
+                module,
+                drone,
+                SEntMan.GetComponent<TransformComponent>(drone).Coordinates);
+            SEntMan.EventBus.RaiseLocalEvent(drone, install);
         });
 
         await Pair.RunSeconds(5);
@@ -66,8 +69,12 @@ public sealed class CMUDroneModuleDurabilityTest : GameTest
             Assert.That(applied, Is.Not.Null);
             Assert.That(applied!.GetTotal(), Is.EqualTo(FixedPoint2.New(16)));
 
-            var uninstall = new InteractUsingEvent(user, screwdriver, drone, SEntMan.GetCoordinates(drone));
-            SEntMan.EventBus.RaiseLocalEvent(SEntMan.GetNetCoordinates(drone), uninstall);
+            var uninstall = new InteractUsingEvent(
+                user,
+                screwdriver,
+                drone,
+                SEntMan.GetComponent<TransformComponent>(drone).Coordinates);
+            SEntMan.EventBus.RaiseLocalEvent(drone, uninstall);
         });
 
         await Pair.RunSeconds(5);
@@ -95,9 +102,14 @@ public sealed class CMUDroneModuleDurabilityTest : GameTest
             var drone = SSpawnAtPosition("CMUDroneAndroid", map.GridCoords);
             SEntMan.GetComponent<CMUDroneAndroidComponent>(drone).LimbSeveranceChanceMultiplier = multiplier;
 
-            var body = Server.System<SharedBodySystem>();
-            var sever = new BodyPartSeverAttemptEvent(drone, arm.Id, BodyPartType.Arm);
-            SEntMan.EventBus.RaiseLocalEvent(arm.Id, ref sever, broadcast: true);
+            var index = Server.System<CMUMedicalBodyIndexSystem>();
+            Assert.That(index.TryGetBodyPart(
+                drone,
+                new(BodyPartType.Arm, BodyPartSymmetry.Left),
+                out var arm), Is.True);
+
+            var sever = new BodyPartSeverAttemptEvent(drone, arm, BodyPartType.Arm);
+            SEntMan.EventBus.RaiseLocalEvent(arm, ref sever, broadcast: true);
 
             Assert.That(sever.Succeeded, Is.EqualTo(expectSever));
         });
