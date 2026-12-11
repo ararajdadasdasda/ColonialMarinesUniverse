@@ -209,6 +209,11 @@
       RMCSkillMeleeWeapons: 2
       RMCSkillSmartGun: 1
       RMCSkillEndurance: 3
+    - type: DemoSpecWhitelist
+    - type: GrenadeSpecWhitelist
+    - type: ScoutWhitelist
+    - type: SniperWhitelist
+    - type: PyroWhitelist
 
 - type: entity
   parent: CMUDroneModuleBase
