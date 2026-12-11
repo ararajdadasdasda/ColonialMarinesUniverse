@@ -215,7 +215,7 @@
   parent: CMUDroneModuleBase
   id: CMUDroneModuleMelee
   name: drone melee combat module
-  description: A close-quarters module that reduces incoming damage by 20%, gives limbs a 50% chance to resist non-surgical severance, and grants the Machine Grip.
+  description: A close-quarters module focusing upon direct melee combat, forgoing the firearm routines it overclocks the androids proccessors. 
   components:
   - type: Sprite
     state: mcontroller
@@ -223,7 +223,7 @@
     skills:
       RMCSkillCqc: 4
       RMCSkillMeleeWeapons: 4
-      RMCSkillEndurance: 3
+      RMCSkillEndurance: 4
     damageReceivedMultiplier: 0.8
     severanceChanceMultiplier: 0.5
       machineGrip: true
