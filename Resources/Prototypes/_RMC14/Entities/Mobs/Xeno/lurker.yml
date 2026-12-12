@@ -73,6 +73,7 @@
     maxPlasma: 400
     plasmaRegenOnWeeds: 4.5
   - type: CMArmor
+    xenoArmor: 10
     explosionArmor: 20
   - type: XenoEvolution
     max: 500
@@ -87,19 +88,19 @@
   - type: XenoClaws
     clawType: Sharp
   - type: MeleeWeapon
-    attackRate: 0.75
+    attackRate: 0.85
     damage:
       types:
-        Blunt: 11.66
-        Slash: 11.67
-        Piercing: 11.67
+        Blunt: 13
+        Slash: 13
+        Piercing: 13
   - type: Tackle
   - type: MovementSpeedModifier
-    baseWalkSpeed: 2.7
-    baseSprintSpeed: 5
+    baseWalkSpeed: 2.9
+    baseSprintSpeed: 5.3
   - type: SlowOnPull
     slowdowns:
-    - multiplier: 0.53
+    - multiplier: 0.60
       whitelist:
         components:
         - Marine
