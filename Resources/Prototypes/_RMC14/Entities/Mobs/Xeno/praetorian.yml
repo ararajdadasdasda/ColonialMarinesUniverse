@@ -39,6 +39,7 @@
     - ActionXenoTailStab
     - ActionXenoAcidNormal
     - ActionXenoSpitPraetorian
+    - ActionXenoPraetorianEnzymaticBreath
     - ActionXenoDash
     - ActionXenoAcidBall
     - ActionXenoSprayAcidPraetorian
@@ -122,6 +123,12 @@
     prefix: praetorian
   - type: XenoSpit
     projectileId: XenoSpitProjectilePraetorian
+  - type: XenoScatteredSpit
+    plasmaCost: 55
+    speed: 22
+    projectileId: XenoVenatorBreathProjectile
+    maxProjectiles: 5
+    maxDeviation: 25
   - type: XenoSprayAcid
     barricadeDamage:
       types:

@@ -2011,6 +2011,28 @@
     cooldown: 11
 
 - type: entity
+  id: ActionXenoPraetorianEnzymaticBreath
+  parent: ActionXenoBase
+  name: Enzymatic Breath (55)
+  description: Spit a short spread of acid that marks an area with corrosive pools.
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    useDelay: 11
+  - type: Sprite
+    layers:
+    - sprite: _CM13/Actions/xeno_strain_actions.rsi
+      state: venator_enzymatic_breath
+      map: ["enum.ActionVisuals.Icon"]
+  - type: TargetAction
+    repeat: true
+    range: 8
+    checkCanAccess: false
+  - type: WorldTargetAction
+    event: !type:XenoScatteredSpitActionEvent
+  - type: ActionBlockIfResting
+
+- type: entity
   id: ActionXenoPlateBash
   parent: ActionXenoBase
   name: Plate Bash
