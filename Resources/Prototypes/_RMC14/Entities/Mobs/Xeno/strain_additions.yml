@@ -122,7 +122,6 @@
     - ActionXenoProduceChemical
     - ActionXenoRemoveChemical
     - ActionXenoDevolve
-    - ActionXenoToxicSlash
     - ActionXenoParalyzingSlash
   - type: XenoStrain
     name: rmc-xeno-alchemist-name
@@ -130,8 +129,8 @@
     popup: rmc-xeno-alchemist-popup
   - type: XenoAlchemist
   - type: CMArmor
-    xenoArmor: 25
-    explosionArmor: 20
+    xenoArmor: 20
+    explosionArmor: 15
   - type: MovementSpeedModifier
     baseWalkSpeed: 2.3
     baseSprintSpeed: 3.8
