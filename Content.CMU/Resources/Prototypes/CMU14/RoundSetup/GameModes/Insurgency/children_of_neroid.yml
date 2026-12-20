@@ -73,12 +73,26 @@
           - id: RMCMaskKeffiyehRed
         - name: Armour
           entries:
-          - id: CMUArmorBoneTribal
+          - id: CMUYautjaEmissaryArmorClassic
             amount: 1
-            points: 50
+            points: 25
             max: 1
-          - id: CMUHelmetBoneTribal
-            amount: 5
+          - id: CMUYautjaBadBloodArmorScavengerAlt
+            amount: 2
+            points: 25
+            max: 2
+          - id: CMUYautjaBadBloodArmorCommandoAlt
+            amount: 1
+            points: 25
+            max: 2
+          - id: CMUYautjaMaskBadBloodCommandoAlt
+            amount: 2
+            points: 5
+          - id: CMUYautjaMaskBadBloodPatchwork
+            amount: 2
+            points: 5
+          - id: CMUYautjaMaskBadBloodEmissaryClassic
+            amount: 1
             points: 5
           - id: RMCCoatMilitiaBrace
             amount: 10
@@ -97,9 +111,9 @@
           - id: WeaponShotgunM357
             amount: 10
             points: 3
-          - id: RMCWeaponRifleABR40
-            amount: 5
-            points: 2
+          - id: AU14WeaponRifleABR40TacticalVAI
+            amount: 10
+            points: 5
           - id: RMCWeaponBoltActionRifle
             amount: 10
             points: 1
@@ -109,21 +123,25 @@
             amount: 5
             points: 3
           - id: AU14KitWeaponM16A2
-            amount: 2
-            points: 3
-          - id: AU14KitWeaponMar40
             amount: 3
             points: 4
+          - id: AU14KitWeaponMar40
+            amount: 4
+            points: 5
         - name: Ammo
           entries:
           - id: RMCBoxShotgunBuckshot
             points: 1
-          - id: RMCMagazineRifleABR40
-            points: 2
+          - id: RMCMagazineRifleL42AAP
+            points: 5
+          - id: RMCMagazineRifleL42AAP
+            points: 5
+          - id: RMCMagazineRifleL42AExtended
+            points: 5
           - id: RMCMagazineRifleHunting
             points: 3
           - id: RMCMagazineLMGQYJ72
-            amount: 3
+            amount: 10
             points: 5
           - id: CMUMagazineRifleM16Extended
             amount: 16
@@ -134,8 +152,8 @@
         - name: Special Weaponry
           entries:
           - id: RMCWeaponLMGQYJ72
-            amount: 2
-            points: 50
+            amount: 4
+            points: 25
           - id: AU14CrateMortarKitRMC
             points: 100
           - id: CMUATGMCase
