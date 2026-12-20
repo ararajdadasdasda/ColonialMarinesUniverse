@@ -58,8 +58,8 @@
           - id: RMCWeaponSMGMP27
             amount: 5
             points: 10
-          - id: CMUWeaponRifleAR10Colony
-            amount: 3
+          - id: AU14WeaponRifleM16A1 
+            amount: 5
             points: 10
         - name: Ammo
           entries:
@@ -90,7 +90,13 @@
           - id: RMCMagazineSMGMAC15Ext
             amount: 5
             points: 10
-          - id: RMCMagazineRifleAR10
+          - id: CMUMagazineRifleM16APExt
+            amount: 10
+            points: 15
+          - id: CMUMagazineRifleM16Extended
+            amount: 10
+            points: 5
+          - id: RMCMagazineRifleM16
             amount: 10
             points: 5
         - name: Explosives
