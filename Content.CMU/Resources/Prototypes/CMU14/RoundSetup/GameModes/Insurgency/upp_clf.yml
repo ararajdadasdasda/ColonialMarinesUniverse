@@ -41,17 +41,17 @@
             points: 4
             max: 10
           - id: RMCWeaponRifleType71
+            amount: 3
+            points: 5
+            max: 3
+          - id: RMCWeaponShotgunType23
             amount: 2
             points: 5
             max: 2
-          - id: RMCWeaponShotgunType23
-            amount: 1
-            points: 5
-            max: 1
           - id: RMCWeaponRifleAK4047
-            amount: 1
+            amount: 2
             points: 5
-            max: 1
+            max: 2
           - id: RMCWeaponBoltActionRifle
             amount: 10
             points: 2
@@ -69,13 +69,13 @@
             points: 3
             max: 10
           - id: CMU14WeaponPistolGlock75
-            amount: 4
+            amount: 5
             points: 2
-            max: 4
+            max: 5
           - id: AU14WeaponPistolTPR23B
-            amount: 4
+            amount: 5
             points: 2
-            max: 4
+            max: 5
         - name: Ammunition
           entries:
           - id: RMCMagazineSMGType64
