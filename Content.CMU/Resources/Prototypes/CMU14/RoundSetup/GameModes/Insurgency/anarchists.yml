@@ -182,6 +182,15 @@
           - id: RMCArmorVest
             amount: 2
             points: 5
+          - id: RMCCoatMilitiaHauberk
+            amount: 10
+            points: 3
+          - id: RMCArmorMercenaryMiner
+            amount: 2
+            points: 50
+          - id: RMCArmorHelmetMercenaryMiner
+            amount: 2
+            points: 5
           - id: RMCArmorHelmetSPPFirefighter
             amount: 3
             points: 10
