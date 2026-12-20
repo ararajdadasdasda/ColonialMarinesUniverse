@@ -143,10 +143,10 @@
   - type: AddJobsRule
     jobs:
       AU14JobCLFCellLeader: 1
-      AU14JobCLFRadioOperator: 2
+      AU14JobCLFRadioOperator: 1
       AU14JobCLFPhysician: 3
       AU14JobCLFGuerilla: 6
-      AU14JobCLFSapper: 3
+      AU14JobCLFSapper: 4
 
 - type: entity
   id: ColonyAntags
