@@ -177,33 +177,33 @@
         - name: Armour
           entries:
           - id: CMArmorM4PMCCorporate
-            amount: 3
+            amount: 4
             points: 4
-            max: 3
+            max: 4
           - id: CMArmorM3VLBallistics
-            amount: 1
-            points: 4
-            max: 1
-          - id: ArmorHelmetPMCRiotShield
-            amount: 3
-            points: 3
-            max: 3
-          - id: CMUArmorProdigyFlakVestMedical
-            amount: 1
-            points: 5
-            max: 1
-          - id: RMCArmorHelmetMercenary
             amount: 2
+            points: 3
+            max: 2
+          - id: ArmorHelmetPMCRiotShield
+            amount: 6
+            points: 3
+            max: 6
+          - id: CMUArmorProdigyFlakVestMedical
+            amount: 3
+            points: 5
+            max: 3
+          - id: RMCArmorHelmetMercenary
+            amount: 4
             points: 25
           - id: RMCArmorMercenary
-            amount: 2
+            amount: 4
             points: 20
           - id: CMMaskCoif
             amount: 3
             points: 1
             max: 3
           - id: CMArmorFreelancer
-            amount: 1
+            amount: 3
             points: 10
             max: 1
       - name: Black Market Goods.
@@ -212,9 +212,9 @@
         - name: Weaponry
           entries:
           - id: AU14WeaponRifleABR40TacticalVAI
-            amount: 3
+            amount: 5
             points: 3
-            max: 3
+            max: 5
           - id: RMCWeaponBoltActionRifle
             amount: 3
             points: 2
@@ -232,33 +232,33 @@
             points: 5
             max: 3
           - id: WeaponShotgunM357
-            amount: 3
+            amount: 5
             points: 5
-            max: 3
+            max: 5
           - id: RMCD18Case
             amount: 3
             points: 3
             max: 3
           - id: WeaponRifleMAR40
-            amount: 3
+            amount: 5
             points: 7
-            max: 3
+            max: 5
           - id: RMCWeaponShotgunHG3712
-            amount: 3
+            amount: 5
             points: 7
-            max: 3
+            max: 5
           - id: RMCWeaponSMGFP9000
-            amount: 2
+            amount: 3
             points: 8
-            max: 2
+            max: 3
           - id: RuMCWeaponShotgunMR35
-            amount: 2
+            amount: 3
             points: 10
-            max: 2
+            max: 3
           - id: RMCWeaponRifleAK4047
-            amount: 1
+            amount: 2
             points: 12
-            max: 1
+            max: 2
         - name: Special Weaponry
           entries:
           - id: RMCWeaponLauncherDisposableFolded
