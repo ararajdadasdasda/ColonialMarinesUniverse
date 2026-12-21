@@ -146,7 +146,7 @@
       AU14JobCLFRadioOperator: 1
       AU14JobCLFPhysician: 3
       AU14JobCLFGuerilla: 5
-      AU14JobCLFSapper: 3
+      AU14JobCLFSapper: 2
 
 - type: entity
   id: ColonyAntags
