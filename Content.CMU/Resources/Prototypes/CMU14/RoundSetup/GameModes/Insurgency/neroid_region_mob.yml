@@ -193,10 +193,10 @@
             points: 5
             max: 3
           - id: RMCArmorHelmetMercenary
-            amount: 3
+            amount: 2
             points: 25
           - id: RMCArmorMercenary
-            amount: 3
+            amount: 2
             points: 20
           - id: CMMaskCoif
             amount: 3
