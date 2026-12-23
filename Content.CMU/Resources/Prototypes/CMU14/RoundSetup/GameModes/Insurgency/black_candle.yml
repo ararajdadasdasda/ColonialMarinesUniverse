@@ -296,6 +296,8 @@
           entries:
           - id: RMCMK481ShotgunCase
             points: 50
+          - id: RMCScoutSpecEquipmentCase
+            points: 50
           - id: AU14CaseXM99A
             points: 50
           sharedJOLimit: 1
