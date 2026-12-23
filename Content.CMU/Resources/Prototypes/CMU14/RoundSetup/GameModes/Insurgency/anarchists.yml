@@ -41,10 +41,10 @@
             amount: 2
             points: 2
           - id: RMCD18Case
-            amount: 4
+            amount: 2
             points: 1
           - id: WeaponShotgunM357
-            amount: 6
+            amount: 3
             points: 5
           - id: WeaponShotgunM357Sawn
             amount: 4
