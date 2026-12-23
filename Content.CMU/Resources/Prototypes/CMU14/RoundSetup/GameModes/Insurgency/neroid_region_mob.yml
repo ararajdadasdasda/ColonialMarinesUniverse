@@ -240,17 +240,17 @@
             points: 3
             max: 3
           - id: WeaponRifleMAR40
-            amount: 5
+            amount: 3
             points: 7
             max: 5
           - id: RMCWeaponShotgunHG3712
-            amount: 5
+            amount: 3
             points: 7
             max: 5
           - id: RMCWeaponSMGFP9000
-            amount: 3
+            amount: 2
             points: 8
-            max: 3
+            max: 2
           - id: RuMCWeaponShotgunMR35
             amount: 3
             points: 10
