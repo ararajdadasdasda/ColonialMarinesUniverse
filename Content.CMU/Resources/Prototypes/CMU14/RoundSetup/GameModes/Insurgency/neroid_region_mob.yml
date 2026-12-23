@@ -182,16 +182,16 @@
             max: 3
           - id: CMArmorM3VLBallistics
             amount: 2
-            points: 3
+            points: 5
             max: 2
           - id: ArmorHelmetPMCRiotShield
             amount: 4
             points: 3
             max: 4
           - id: CMUArmorProdigyFlakVestMedical
-            amount: 3
+            amount: 2
             points: 5
-            max: 3
+            max: 2
           - id: RMCArmorHelmetMercenary
             amount: 2
             points: 25
