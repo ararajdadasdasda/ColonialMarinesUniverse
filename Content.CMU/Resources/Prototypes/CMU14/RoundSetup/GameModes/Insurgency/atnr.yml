@@ -236,8 +236,8 @@
             amount: 10
             max: 10
           - id: AU14TattooGun
-            amount: 2
-            max: 2
+            amount: 1
+            max: 1
           - id: AU14TattooInkCartridge
             amount: 6
             max: 6
