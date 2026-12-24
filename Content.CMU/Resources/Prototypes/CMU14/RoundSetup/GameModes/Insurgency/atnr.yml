@@ -328,9 +328,9 @@
         - name: Armour
           entries:
           - id: AU14HAZOPShelmet
-            amount: 11
+            amount: 10
             points: 4
-            max: 11
+            max: 10
           - id: AU14CMBCIUHelmet
             amount: 6
             points: 3
