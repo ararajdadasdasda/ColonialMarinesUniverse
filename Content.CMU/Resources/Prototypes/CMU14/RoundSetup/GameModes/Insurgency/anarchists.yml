@@ -151,13 +151,13 @@
             amount: 2
             points: 30
           - id: CMUTankFlamerPhoron
-            amount: 4
+            amount: 3
             points: 10
           - id: AU14KitUPPHATHJRA12
             amount: 2
             points: 50
           - id: AU14BallisticShieldRMC
-            amount: 4
+            amount: 3
             points: 10
           - id: RMCPamphletAdminCQC4
             amount: 5
