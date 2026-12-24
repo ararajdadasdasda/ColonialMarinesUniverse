@@ -125,9 +125,6 @@
           - id: AU14PacketGrenadeHighExplosiveUPPFilled
             amount: 5
             points: 10
-          - id: AU14PacketGrenadeHighExplosiveRMCFilled
-            amount: 5
-            points: 10
           - id: RMCWeaponLauncherDisposableFolded
             amount: 5
             points: 20
