@@ -332,24 +332,27 @@
             points: 4
             max: 10
           - id: AU14CMBCIUHelmet
-            amount: 6
+            amount: 5
             points: 3
-            max: 6
+            max: 5
           - id: AU14ArmorM3UACG
             amount: 50
             points: 2
           - id: CMU14CLFCommandoHelmet
             amount: 50
             points: 2
-          - id: AU14AltynCustom
-            amount: 2
-            points: 15
           - id: AU14UACGHelmet
             amount: 50
             points: 3
           - id: AU14DesertM10Helmet
             amount: 50
             points: 3
+          - id: AU14ArmorHelmetCovert
+            amount: 2
+            points: 10
+          - id: CMArmorM3VLBallistics
+            amount: 2 
+            points: 10
         - name: Misc.
           entries:
           - id: AU14WebbingMagazine
