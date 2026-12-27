@@ -43,7 +43,7 @@
           - id: RMCWeaponRifleType71
             amount: 2
             points: 5
-            max: 3
+            max: 2
           - id: RMCWeaponShotgunType23
             amount: 2
             points: 5
