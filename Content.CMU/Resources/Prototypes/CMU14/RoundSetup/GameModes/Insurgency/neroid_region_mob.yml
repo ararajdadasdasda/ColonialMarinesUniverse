@@ -214,7 +214,7 @@
           - id: AU14WeaponRifleABR40TacticalVAI
             amount: 4
             points: 3
-            max: 5
+            max: 4
           - id: RMCWeaponBoltActionRifle
             amount: 3
             points: 2
