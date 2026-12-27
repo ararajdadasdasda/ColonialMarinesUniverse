@@ -162,9 +162,9 @@
         - name: Exclusive Equipment.
           entries:
           - id: RMCM85A1Case
-            amount: 3
+            amount: 2
             points: 10
-            max: 3
+            max: 2
           - id: AU14CaseM4RA
             amount: 3
             points: 10
