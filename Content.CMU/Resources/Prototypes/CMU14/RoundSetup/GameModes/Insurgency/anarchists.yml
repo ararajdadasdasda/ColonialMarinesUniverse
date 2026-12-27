@@ -157,7 +157,7 @@
             amount: 2
             points: 50
           - id: AU14BallisticShieldRMC
-            amount: 3
+            amount: 2
             points: 10
           - id: RMCPamphletAdminCQC4
             amount: 5
